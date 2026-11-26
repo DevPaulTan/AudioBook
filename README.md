@@ -1,5 +1,13 @@
 # Audiobooks for RG35XX Plus
 
+## ⬇️ Download
+
+**[Click here for the latest version](https://github.com/DevPaulTan/AudioBook/releases/latest)**, then under **Assets** click `Audiobooks-vX.X.X.zip` to download it.
+
+1. Unzip it. Inside is an `APPS` folder.
+2. Copy everything inside `APPS` into `Roms/APPS` on your SD card.
+3. Start the app from **App Center** on your device.
+
 An [Audiobookshelf](https://www.audiobookshelf.org/) client and local audiobook player for Anbernic RG35XX handhelds (stock firmware).
 
 - Browse your Audiobookshelf server: Home shelves, Books, Series, Authors, Collections
