@@ -17,6 +17,12 @@ An [Audiobookshelf](https://www.audiobookshelf.org/) client and local audiobook 
 - Captions from .srt / .vtt / .lrc files
 - Speed control, sleep timer, remappable buttons, 8-bit theme
 
+| Library | Player |
+|---|---|
+| ![Library of books on the SD card](screenshots/library.png) | ![Now playing screen](screenshots/player.png) |
+
+<sub>Screenshots use public-domain classics with demo covers.</sub>
+
 ## Install
 
 1. Download the latest zip from [Releases](../../releases).
